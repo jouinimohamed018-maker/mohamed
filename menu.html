@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu Café Douceur</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container">
+      <div class="logo">Sip and chill</div>
+      <nav class="nav-links" id="navLinks">
+        <a href="accueil.html">Accueil</a>
+        <a href="#">À propos</a>
+        <a href="#">Contact</a>
+      </nav>
+      <div class="menu-toggle" id="menuToggle">
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- MENU SECTION -->
+  <section class="menu-section">
+    <h1>Notre Menu</h1>
+
+    <div class="menu-category">
+      <h2>☕ Cafés</h2>
+      <div class="menu-items">
+        <div class="item">
+          <h3>Espresso</h3>
+          <p>Un shot intense de café noir.</p>
+          <span>2.5 dt</span>
+        </div>
+        <div class="item">
+          <h3>Latte</h3>
+          <p>Avec lait chaud et mousse légère.</p>
+          <span>4 dt</span>
+        </div>
+        <div class="item">
+          <h3>Capuccino</h3>
+          <p>Un classique à l’italienne.</p>
+          <span>5 DT</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-category">
+      <h2>🍹 Boissons fraîches</h2>
+      <div class="menu-items">
+        <div class="item">
+          <h3>smoothie</h3>
+          <p>red, blue , pina colada , </p>
+          <span>8 dt</span>
+        </div>
+        <div class="item">
+          <h3>Limonade </h3>
+          <p>Fait maison, fraîche et pétillante.</p>
+          <span>5 dt</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-category">
+      <h2>🍰 Pâtisseries</h2>
+      <div class="menu-items">
+        <div class="item">
+          <h3>pain chocolat</h3>
+          <p>Moelleux, généreux, délicieux.</p>
+          <span>3.00 dt</span>
+        </div>
+        <div class="item">
+          <h3>croissant salée</h3>
+          <p>Onctueux </p>
+          <span>5 dt</span>
+        </div>
+      </div>
+    </div>
+    <div class="menu-category">
+      <h2>🍰 extra</h2>
+      <div class="menu-items">
+        <div class="item">
+          <h3>nestlé</h3>
+          <p>Moelleux, généreux, délicieux.</p>
+          <span>1 dt</span>
+        </div>
+        <div class="item">
+          <h3>vanille , caramel ,noisette</h3>
+          <p>Onctueux </p>
+          <span>1 dt</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+
+</body>
+</html>
